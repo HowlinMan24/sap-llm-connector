@@ -1,0 +1,15 @@
+pandas~=2.3.3
+requests~=2.34.2
+python-dotenv~=1.2.2
+hdbcli
+cython
+
+# pyrfc requires the SAP NWRFC SDK — cannot install from PyPI.
+# Steps:
+#   1. Get SAP S-user access from your SAP Basis team
+#   2. Download NWRFC SDK 7.50 from SAP Support Portal (Note 2573790) — pick the build for your OS/arch
+#   3. Extract and set: export SAPNWRFC_HOME=/path/to/nwrfcsdk
+#   4. Run: pip install git+https://github.com/SAP/PyRFC.git
+# pyrfc @ git+https://github.com/SAP/PyRFC.git
+
+pyrfc~=3.3.1
